@@ -1,0 +1,30 @@
+.env
+*.pkl
+*.joblib
+.quarto/
+docs/.quarto/
+**/*.quarto_ipynb
+*.quarto_ipynb_*
+__pycache__/
+*.pyc
+output/
+.netlify/
+
+/.quarto/
+*.fdb_latexmk
+*.aux
+*.log
+
+# Never commit pixi environments or build artifacts into the rendered docs
+docs/.pixi/
+docs/.pixi/**
+**/.pixi/
+pixi.*.log
+
+# LaTeX and Quarto build junk
+*.fdb_latexmk
+*.aux
+*.log
+*.out
+*.toc
+*.fls

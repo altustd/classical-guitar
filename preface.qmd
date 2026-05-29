@@ -1,0 +1,58 @@
+---
+title: "Preface"
+number-sections: false
+---
+
+# Preface {.unnumbered}
+
+This book is a practical companion for anyone who plays — or wants to play — the classical nylon-string guitar. It grew out of my own practice sessions, frustrations, and small breakthroughs while learning and re-learning pieces that have been part of the repertoire for centuries.
+
+Classical guitar is deceptively simple. The instrument itself is modest: six strings, a resonant box, no electronics required. Yet the demands it places on the player — independent finger control, tonal variety, musical phrasing across long lines, and the simultaneous management of melody, bass, and inner voices — are profound. Many players, myself included, reach a plateau where "just practicing more" stops yielding clear progress. This guide is my attempt to cut through that plateau with focused, structured material.
+
+## What This Book Is {.unnumbered}
+
+It is not a method book in the traditional sense. You will not find page after page of open-string exercises or endless scale patterns (though both have their place). Instead, it is a study aid built around real musical examples: short etudes, excerpts from the standard repertoire, and original studies designed to isolate specific technical and musical problems.
+
+Each chapter centers on one or two carefully chosen pieces or technical focuses. For every example you will find:
+
+- Full sheet music (standard notation)
+- Tablature alongside or as an alternative view
+- Audio references for phrasing and tone
+- Targeted practice suggestions that address the actual difficulties players encounter
+
+The goal is deliberate practice: knowing exactly what to work on, why it matters, and how to measure improvement.
+
+## Who This Book Is For {.unnumbered}
+
+- Intermediate players who can read music and tablature but want clearer guidance on *how* to practice
+- Players returning to the guitar after a break who need efficient ways to rebuild technique and musicality
+- Teachers looking for well-annotated supplemental material for students
+- Anyone who loves the sound of the classical guitar and wants to understand it more deeply through doing
+
+If you are a complete beginner, I recommend pairing this book with a good teacher or a structured beginner method. The material here assumes you already have basic right- and left-hand technique and can produce a clean tone.
+
+## How to Use This Book {.unnumbered}
+
+Read it at the instrument. The page is not the destination; the guitar is.
+
+Each chapter follows a consistent pattern:
+
+1. **Context** — why this piece or technique matters in the broader landscape of classical guitar playing
+2. **The Score** — the music itself, with annotations highlighting the spots that deserve extra attention
+3. **Practice Strategies** — specific, repeatable drills that isolate the hard parts
+4. **Musical Goals** — what the passage should ultimately *sound* like, not just feel like under the fingers
+
+The audio examples (linked or embedded) are essential. Classical guitar is an aural tradition as much as a written one. Listen, imitate, then make it your own.
+
+## A Note on Editions and Sources {.unnumbered}
+
+All scores in this book were prepared specifically for these studies. Where I draw from public-domain works (Sor, Giuliani, Carcassi, Bach transcriptions, etc.), I have modernized fingering and layout for clarity while respecting the composer's intent. Tablature is provided as a learning aid, not a substitute for reading standard notation. Over time you will find that tablature becomes less necessary as your ear and musical memory strengthen.
+
+## The Road Ahead {.unnumbered}
+
+There is a companion volume planned for the ukulele that follows the same philosophy: real music, clear guidance, audio support, and practice that actually moves the needle.
+
+Classical guitar rewards patience and precision more than almost any other instrument I have played. My hope is that this guide helps you spend your practice time wisely, hear more clearly, and enjoy the process of turning black dots on a page into something beautiful and alive under your hands.
+
+— Troy Altus  
+May 2026

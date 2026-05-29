@@ -1,0 +1,36 @@
+---
+title: "References"
+number-sections: false
+---
+
+# References {.unnumbered}
+
+This bibliography lists the printed sources cited in the text along with a small number of additional works that have shaped the approach taken in this book. Full publication details appear in the BibTeX file `references.bib`.
+
+The classical guitar literature is vast. These are the volumes I have found most useful for technical clarity, musical insight, and practical teaching ideas. I encourage you to explore widely and treat every book as a conversation partner rather than an authority.
+
+## Primary Sources {.unnumbered}
+
+- Duarte, John. *The Guitarist's ABC of Music*. Universal Edition, 1970.
+- Shearer, Aaron. *Learning the Classical Guitar*. 3 vols. Mel Bay Publications, 1990.
+- Duncan, Charles. *The Art of Classical Guitar Playing*. Summy-Birchard, 1980.
+- Tennant, Scott. *Pumping Nylon: The Classical Guitarist's Technique Handbook*. Alfred Music, 1995.
+
+## Additional Recommended Reading {.unnumbered}
+
+- Parkening, Christopher. *The Christopher Parkening Guitar Method*. Vol. 1. Hal Leonard, 1997.
+- Noad, Frederick. *Solo Guitar Playing*. 4th ed. Schirmer Books, 1998.
+- Carlevaro, Abel. *School of Guitar*. Boosey & Hawkes, 1984.
+
+New editions and translations appear regularly. Check the publisher's website or your local music dealer for the most current printings.
+
+## Online and Multimedia Resources {.unnumbered}
+
+The scores and audio examples in this book are original or newly prepared for these studies. For historical recordings and public-domain editions, the following collections are invaluable:
+
+- International Music Score Library Project (IMSLP)
+- Mutopia Project
+- Archive.org (historical 78 rpm transfers and early LP recordings)
+- YouTube channels of major conservatories and competition winners (for study, not imitation)
+
+Use these resources to develop your ear and your sense of stylistic variety. Then return to the page and make the music your own.

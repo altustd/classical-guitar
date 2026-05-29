@@ -1,0 +1,59 @@
+---
+title: "Appendix A — Resources and Tools"
+number-sections: false
+---
+
+# Appendix A — Resources and Tools {.unnumbered}
+
+This appendix collects practical information that would otherwise clutter the main chapters: recommended equipment, software for generating scores and audio, practice tools, and sources for public-domain music.
+
+## Instruments and Setup {.unnumbered}
+
+A good student classical guitar from a reputable maker (Cordoba, Yamaha, Alhambra, etc.) is sufficient for the first several years of serious study. The most important factors are:
+
+- A comfortable neck profile for your hand size
+- Properly dressed frets with low action (but not so low that buzzing occurs)
+- A solid top (spruce or cedar) rather than laminated
+
+Strings: Most players settle on medium-tension nylon or composite sets (e.g., D'Addario Pro-Arté, Savarez Alliance, or Augustine). Experiment. The "best" string is the one that lets you produce the tone you hear in your head with the least physical effort.
+
+Nails: Right-hand fingernail shape and length are personal. The goal is a clean, predictable attack that allows both flesh and nail tone. Many players file a slight ramp on the left side of each nail (as viewed from the player's perspective) so the string releases cleanly.
+
+## Score and Audio Generation {.unnumbered}
+
+The scores in this book were prepared with a combination of:
+
+- **LilyPond** — for high-quality engraving of both notation and tablature
+- **MuseScore** — convenient for quick drafts and audio mockups
+- **Audacity** or **Reaper** — for recording and light editing of audio examples
+
+If you wish to create your own practice materials, I strongly recommend learning at least basic LilyPond. The initial learning curve is steep, but the output quality and reproducibility are unmatched for guitar music. Tablature support is excellent, and you can generate both PDF and MIDI directly from the same source file.
+
+For audio playback within the HTML version of this book, Quarto's native audio embedding is used. The source files for all examples live alongside the Quarto project so that anyone who clones the repository can regenerate or modify them.
+
+## Practice Aids {.unnumbered}
+
+- **Metronome** — Any reliable app or physical device. The goal is not to play like a machine, but to use the machine to diagnose where your internal pulse wavers.
+- **Drone apps or sustained-tone devices** — Useful for intonation work on open strings and natural harmonics.
+- **Recording device** — Your phone is fine. The act of listening back to yourself is one of the highest-leverage practice activities available.
+- **Mirror or video** — Watching your right-hand position from the side often reveals tension or inefficient motion that you cannot feel.
+
+## Public-Domain Music Sources {.unnumbered}
+
+- IMSLP / Petrucci Music Library — imslp.org
+- Mutopia Project — mutopiaproject.org
+- Boije Collection (Swedish Music Library) — many rare guitar editions
+- Rischel & Birket-Smith Collection (Danish Royal Library)
+
+Always verify the edition you download. A clean modern engraving is often more useful for study than a blurry scan of a 19th-century print, even if the latter is "authentic."
+
+## Staying Current {.unnumbered}
+
+The classical guitar world is small but active. Good places to follow new recordings, editions, and pedagogical ideas:
+
+- Classical Guitar magazine (print and online)
+- The classical guitar forums at delcamp.net and talkclassical.com
+- YouTube channels of current competition winners and conservatory faculty (use them as examples, not idols)
+- Local guitar societies and masterclasses — nothing replaces hearing and watching a fine player in the same room
+
+The best resource, however, remains the instrument itself and the music written for it. Return to the guitar often, with specific questions, and listen carefully to what it tells you.

@@ -1,0 +1,48 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - images/
+
+book:
+  title: "Classical Guitar Companion"
+  subtitle: "A Practical Study Guide for Nylon-String Players"
+  author: "Troy Altus"
+  date: "May 2026"
+  repo-url: https://github.com/altustd/classical-guitar
+  chapters:
+    - preface.qmd
+    - index.qmd
+    - references.qmd
+  appendices:
+    - appendix-a-resources.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    fig-align: center
+    mermaid:
+      theme: neutral
+  pdf:
+    documentclass: book
+    classoption: [letterpaper, 11pt]
+    geometry:
+      - top=1in
+      - bottom=1in
+      - left=1.25in
+      - right=1in
+    number-sections: true
+    colorlinks: true
+    toc: true
+    toc-depth: 3
+    pdf-engine: latexmk
+    pdf-engine-opts:
+      - -lualatex
+
+bibliography: references.bib
+execute:
+  warning: false
+  message: false

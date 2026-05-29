@@ -1,0 +1,92 @@
+---
+title: "Classical Guitar Companion — User Manual"
+author: "Troy Altus"
+date: "May 2026"
+---
+
+# Classical Guitar Companion — User Manual
+
+**Version 1.0 — May 2026**
+
+This short manual explains how to use the rendered book, how to run it locally, and what to expect from the scores and audio examples.
+
+## Quick Start
+
+1. Open the HTML version in any modern browser: `docs/index.html` (or the published site).
+2. Use the table of contents on the left to navigate.
+3. Click any audio player to hear the corresponding musical example.
+4. For the PDF version, open `Classical-Guitar-Companion.pdf` in any PDF reader. Audio is not embedded in the PDF; use the HTML version for listening.
+
+## HTML Navigation
+
+- **Table of Contents**: collapsible, click any entry to jump.
+- **Search**: top-right search box indexes all text and headings.
+- **Code / examples**: not applicable — this is a prose + music book.
+- **Theme**: clean cosmo theme with good contrast for music study.
+
+The site is fully self-contained after render; no internet required once the `docs/` folder is on your machine.
+
+## PDF Download and Use
+
+The PDF is generated with LuaLaTeX for proper Unicode and music-symbol support. It includes:
+
+- Clickable table of contents
+- Cross-references (when added in future chapters)
+- Print-optimized margins
+
+Recommended use: keep the HTML open on a tablet or second screen while practicing, and use the PDF for annotation or printing specific chapters.
+
+## Reproducing the Book Locally
+
+### Prerequisites
+
+- Git
+- pixi (package manager) — [pixi.sh](https://pixi.sh)
+
+### Setup
+
+```bash
+git clone https://github.com/altustd/classical-guitar.git
+cd classical-guitar
+pixi install
+```
+
+### Rendering
+
+```bash
+pixi run render          # produces docs/ (HTML + PDF)
+pixi run render-pdf      # PDF only
+pixi run preview         # live development server (opens browser)
+```
+
+The `render.sh` wrapper is also provided for environments where `QUARTO_PYTHON` must be set explicitly.
+
+All output lands in `docs/`. The directory is committed so that GitHub Pages and Netlify can serve it directly.
+
+## How Scores and Audio Were Generated
+
+- Scores: prepared in LilyPond (primary) and MuseScore (drafts). Both notation and tablature come from the same source files.
+- Audio: recorded or synthesized examples demonstrating phrasing and tone. Linked from the HTML version.
+- Future chapters will include original etudes and public-domain excerpts with modern fingerings.
+
+If you want to regenerate or modify a score, the LilyPond source files will live alongside the Quarto project in later updates.
+
+## Citing This Work
+
+When referencing the book in academic or pedagogical contexts:
+
+> Altus, Troy. *Classical Guitar Companion: A Practical Study Guide for Nylon-String Players*. 2026. https://altustd.github.io/classical-guitar/
+
+## Known Limitations (v1.0)
+
+- Only the front matter and Chapter 1 are present. Additional chapters on technique, Sor studies, Giuliani, Bach transcriptions, and right-hand arpeggio patterns are planned.
+- Audio examples are minimal in this initial release; more will be added with each new chapter.
+- The ukulele companion volume is not yet published.
+
+## Feedback and Contributions
+
+Issues, suggestions, and corrections are welcome at the GitHub repository. Because this is a personal study aid first and a public resource second, major changes will be driven by my own practice needs — but reader input helps prioritize.
+
+---
+
+*This manual is itself a Quarto document and can be rendered to a standalone PDF if needed.*
